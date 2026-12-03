@@ -604,7 +604,7 @@
   }
   .proj-grid{
     display:grid;
-    grid-template-columns:repeat(3, 1fr);
+    grid-template-columns:repeat(2, 1fr);
     gap:26px;
   }
   .proj-card{
@@ -1347,17 +1347,23 @@
     <div class="proj-grid">
       <div class="proj-card reveal">
         <div class="proj-line"></div>
+        <h3>Mulheres &amp; Bets</h3>
+        <p>Estudo da CLARICE, em parceria com Estratégia Latina e IDEIA, mostra que 42% das brasileiras já apostaram ou apostam em bets e que 67% alertam que as apostas estão destruindo as famílias.</p>
+        <button onclick="openModal('modal-bets')" class="proj-link">LEIA MAIS <span class="proj-plus">+</span></button>
+      </div>
+      <div class="proj-card reveal reveal-delay-1">
+        <div class="proj-line"></div>
         <h3>Pesquisa Meio/Ideia</h3>
         <p>Este projeto reúne o acompanhamento contínuo das intenções de voto desde o início de 2026, desenvolvido no Meio em parceria com o Instituto IDEIA.</p>
         <button onclick="openModal('modal-meio')" class="proj-link">LEIA MAIS <span class="proj-plus">+</span></button>
       </div>
-      <div class="proj-card reveal reveal-delay-1">
+      <div class="proj-card reveal">
         <div class="proj-line"></div>
         <h3>Felicidade</h3>
         <p>Apesar do alto índice de contentamento, 33% dos brasileiros citam a ansiedade como a emoção mais frequente no dia a dia, enquanto 29% apontam o estresse.</p>
         <button onclick="openModal('modal-felicidade')" class="proj-link">LEIA MAIS <span class="proj-plus">+</span></button>
       </div>
-      <div class="proj-card reveal reveal-delay-2">
+      <div class="proj-card reveal reveal-delay-1">
         <div class="proj-line"></div>
         <h3>Assemble to Vote</h3>
         <p>A pesquisa buscou entender como incentivar a participação dos brasileiros nas eleições de 2022 diante do aumento da abstenção.</p>
@@ -1443,6 +1449,42 @@
   </div>
 </div>
 
+<!-- Modal: Mulheres & Bets -->
+<div class="project-modal" id="modal-bets" onclick="closeOnBgClick(event, 'modal-bets')">
+  <div class="modal-inner">
+    <button class="close-btn" onclick="closeModal('modal-bets')">×</button>
+    <span class="eyebrow">Opinião pública · Família</span>
+    <h2>Mulheres &amp; Bets</h2>
+    <p>O estudo “O custo das apostas online para as brasileiras e suas famílias”, realizado pela CLARICE em parceria com a Estratégia Latina e o Instituto IDEIA, parte da perspectiva das mulheres, que administram as dimensões materiais e emocionais da maior parte das famílias brasileiras, para entender a crise das bets por inteiro.</p>
+    <p>As apostas online já foram usadas por 49% dos brasileiros; entre as mulheres, 42% já apostaram ou apostam atualmente e 12% são impactadas por alguém que joga. Além disso, 67% delas alertam que as apostas estão destruindo as famílias (contra 59% dos homens) e 62% defendem a proibição dos jogos online no país (contra 50% dos homens).</p>
+    <p>A pesquisa combinou etapas qualitativas e quantitativas: foram 60 entrevistas em profundidade, realizadas em junho e agosto, e uma enquete com 2.008 pessoas em todo o Brasil, entre 8 e 9 de julho, com margem de erro de 2,2 pontos percentuais.</p>
+    <a href="https://www.clarice.cc/mulheres-e-bets" target="_blank" rel="noopener noreferrer" class="primary-btn">
+      Acessar pesquisa completa
+    </a>
+
+    <div class="media-repercussion">
+      <h4>Repercussão na mídia</h4>
+      <ul class="media-list">
+        <li>
+          <a href="https://cbn.globo.com/programas/estudio-cbn/entrevista/2026/08/18/pesquisa-aponta-que-42percent-das-mulheres-brasileiras-apostam.ghtml" target="_blank" rel="noopener noreferrer">
+            CBN: Pesquisa aponta que 42% das mulheres brasileiras apostam
+          </a>
+        </li>
+        <li>
+          <a href="https://revistamarieclaire.globo.com/comportamento/noticia/2026/09/por-que-as-mulheres-apostam-bets-expoem-desigualdade-e-endividamento.ghtml" target="_blank" rel="noopener noreferrer">
+            Marie Claire: Por que as mulheres apostam em bets? Pesquisa expõe desigualdade e endividamento
+          </a>
+        </li>
+        <li>
+          <a href="https://www.poder360.com.br/poder-brasil/bets-4-em-cada-10-mulheres-apostam-ou-ja-apostaram-online/" target="_blank" rel="noopener noreferrer">
+            Poder360: Bets: 4 em cada 10 mulheres apostam ou já apostaram online
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
 <!-- Modal 1: Pesquisa Meio/Ideia -->
 <div class="project-modal" id="modal-meio" onclick="closeOnBgClick(event, 'modal-meio')">
   <div class="modal-inner">
@@ -1486,13 +1528,18 @@
     <h2>Felicidade e Bem-estar no Brasil</h2>
     <p>Apesar de o brasileiro apresentar, no geral, um alto índice de contentamento, um mergulho profundo nos dados sociais revela camadas complexas sobre como nos sentimos.</p>
     <p>A pesquisa inédita destaca que 33% dos brasileiros citam a ansiedade como a emoção mais frequente no dia a dia, e 29% apontam o estresse. O estudo evidencia paralelos interessantes: perfis específicos, como idosos e grupos religiosos, relatam maior felicidade, enquanto rotinas extenuantes (como escalas de trabalho 6x1) afetam diretamente a percepção de bem-estar dos mais jovens.</p>
-    <a href="https://oglobo.globo.com/brasil/noticia/2026/04/25/o-brasil-e-a-alegria-idosos-e-religiosos-sao-mais-felizes-do-que-jovens-e-quem-trabalha-na-6x1-aponta-pesquisa-inedita.ghtml" target="_blank" rel="noopener noreferrer" class="primary-btn">
-      Ler reportagem completa
+    <a href="https://www.reconnecthappinessatwork.com/mapa-da-felicidade" target="_blank" rel="noopener noreferrer" class="primary-btn">
+      Acessar o Mapa da Felicidade
     </a>
 
     <div class="media-repercussion">
       <h4>Repercussão na mídia</h4>
       <ul class="media-list">
+        <li>
+          <a href="https://oglobo.globo.com/brasil/noticia/2026/04/25/o-brasil-e-a-alegria-idosos-e-religiosos-sao-mais-felizes-do-que-jovens-e-quem-trabalha-na-6x1-aponta-pesquisa-inedita.ghtml" target="_blank" rel="noopener noreferrer">
+            O Globo: O Brasil é a alegria? Idosos e religiosos são mais felizes do que jovens e quem trabalha na 6x1, aponta pesquisa inédita
+          </a>
+        </li>
         <li>
           <a href="https://www.estadao.com.br/esportes/copa-do-mundo/o-que-acontece-com-os-brasileiros-na-copa-felicidade-passageira-diz-pesquisadora/" target="_blank" rel="noopener noreferrer">
             Estadão: O que acontece com os brasileiros na Copa: felicidade passageira
